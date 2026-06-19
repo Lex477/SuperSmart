@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифровая грамотность — SuperSmart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <span class="logo-icon">☀️</span>
+                    <span class="logo-text">SuperSmart</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="index.html#directions" class="nav-link">Направления</a>
+                    <a href="index.html#about" class="nav-link">О нас</a>
+                    <a href="index.html#reviews" class="nav-link">Отзывы</a>
+                    <a href="index.html#contact" class="nav-link">Контакты</a>
+                </nav>
+                <div class="header-phone">
+                    <a href="tel:+79182401811">+7(918)240-18-11</a><br><a href="tel:+79182401815">+7(918)240-18-15</a>
+                </div>
+                <button class="menu-toggle" aria-label="Меню">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="direction-hero blue">
+        <div class="container">
+            <h1>💻 Цифровая грамотность</h1>
+            <p>Подготовим вашего ребенка к цифровой эре! Безопасный интернет, базовое программирование, создание контента — навыки XXI века</p>
+        </div>
+    </section>
+
+    <section class="direction-content">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <div class="content-section">
+                        <h2>Почему цифровая грамотность — must have?</h2>
+                        <p>Мир меняется. Уже сегодня 80% профессий требуют цифровых навыков. Через 10 лет их будут требовать все. Не дайте ребенку отставать!</p>
+                        <ul class="benefits-list">
+                            <li>Безопасное поведение в интернете — защита от мошенников и кибербуллинга</li>
+                            <li>Базовое программирование — логика и алгоритмическое мышление</li>
+                            <li>Создание контента — презентации, видео, графика</li>
+                            <li>Работа с офисными программами — Word, Excel, PowerPoint</li>
+                            <li>Понимание устройств — как работает компьютер и интернет</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>Чему научим?</h2>
+                        <ul class="benefits-list">
+                            <li><strong>Основы программирования</strong> — Scratch, Python для детей</li>
+                            <li><strong>Создание игр</strong> — разработка простых игр в Construct</li>
+                            <li><strong>Веб-дизайн</strong> — создание сайтов с нуля</li>
+                            <li><strong>Работа с графикой</strong> — Photoshop, Canva</li>
+                            <li><strong>Видеомонтаж</strong> — создание роликов для YouTube</li>
+                            <li><strong>Кибербезопасность</strong> — как защитить себя в сети</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="sidebar-form">
+                        <h3>Запишитесь на пробный урок</h3>
+                        <div class="price-card">
+                            <div class="price">3 000 ₽</div>
+                            <div class="price-label">в месяц (8 занятий)</div>
+                        </div>
+                        <form class="contact-form" id="digitalForm">
+                            <div class="form-group">
+                                <label for="name">Имя ребенка</label>
+                                <input type="text" id="name" name="name" required placeholder="Как зовут?">
+                            </div>
+                            <div class="form-group">
+                                <label for="age">Возраст</label>
+                                <input type="number" id="age" name="age" min="6" max="14" required placeholder="Сколько лет?">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Записаться бесплатно</button>
+                            <p class="form-note">Первое занятие бесплатно!</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Будущее уже здесь! Подготовьте ребенка к нему</h2>
+                <p>Не дайте ребенку остаться в прошлом. Научите его создавать, а не просто потреблять контент</p>
+                <a href="index.html#contact" class="btn btn-primary btn-lg">Записаться бесплатно</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 SuperSmart. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('active');
+        });
+
+        document.getElementById('digitalForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо за заявку! Мы свяжемся с вами для организации пробного урока.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

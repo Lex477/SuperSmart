@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дошкольная подготовка — SuperSmart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <span class="logo-icon">☀️</span>
+                    <span class="logo-text">SuperSmart</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="index.html#directions" class="nav-link">Направления</a>
+                    <a href="index.html#about" class="nav-link">О нас</a>
+                    <a href="index.html#reviews" class="nav-link">Отзывы</a>
+                    <a href="index.html#contact" class="nav-link">Контакты</a>
+                </nav>
+                <div class="header-phone">
+                    <a href="tel:+79182401811">+7(918)240-18-11</a><br><a href="tel:+79182401815">+7(918)240-18-15</a>
+                </div>
+                <button class="menu-toggle" aria-label="Меню">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="direction-hero yellow">
+        <div class="container">
+            <h1>🧒 Дошкольная подготовка</h1>
+            <p>Комплексная подготовка к школе: чтение, математика, развитие речи, социализация. Ваш ребенок будет готов к школьным вызовам</p>
+        </div>
+    </section>
+
+    <section class="direction-content">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <div class="content-section">
+                        <h2>Почему подготовка к школе важна?</h2>
+                        <p>Правильная подготовка к школе — залог успешного обучения в будущем. Дети, которые прошли подготовку:</p>
+                        <ul class="benefits-list">
+                            <li>Легко адаптируются к школьной дисциплине</li>
+                            <li>Уже знают буквы, цифры, простые слова</li>
+                            <li>Умеют слушать учителя и выполнять задания</li>
+                            <li>Развиты мелкая моторика и графические навыки</li>
+                            <li>Готовы к новому коллективу и общению</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>Что входит в программу?</h2>
+                        <ul class="benefits-list">
+                            <li><strong>Чтение</strong> — буквы, слоги, чтение слов и предложений</li>
+                            <li><strong>Математика</strong> — счет, основы арифметики, логика</li>
+                            <li><strong>Развитие речи</strong> — расширение словарного запаса, связная речь</li>
+                            <li><strong>Письмо</strong> — прописи, развитие графических навыков</li>
+                            <li><strong>Мир вокруг</strong> — основы окружающего мира</li>
+                            <li><strong>Социализация</strong> — умение общаться со сверстниками</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="sidebar-form">
+                        <h3>Запишитесь на пробное занятие</h3>
+                        <div class="price-card">
+                            <div class="price">2 200 ₽</div>
+                            <div class="price-label">в месяц (8 занятий)</div>
+                        </div>
+                        <form class="contact-form" id="preschoolForm">
+                            <div class="form-group">
+                                <label for="name">Имя ребенка</label>
+                                <input type="text" id="name" name="name" required placeholder="Как зовут?">
+                            </div>
+                            <div class="form-group">
+                                <label for="age">Возраст</label>
+                                <input type="number" id="age" name="age" min="4" max="7" required placeholder="Сколько лет?">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Записаться бесплатно</button>
+                            <p class="form-note">Первое занятие бесплатно!</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Школа не ждет! Подготовьте ребенка уже сегодня</h2>
+                <p>Не дайте ребенку оказаться в сложной ситуации. Подготовка к школе — инвестиция в его будущее</p>
+                <a href="index.html#contact" class="btn btn-primary btn-lg">Записаться бесплатно</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 SuperSmart. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('active');
+        });
+
+        document.getElementById('preschoolForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо за заявку! Мы свяжемся с вами для организации пробного урока.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

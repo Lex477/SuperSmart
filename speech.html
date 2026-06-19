@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Логопед — SuperSmart</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <span class="logo-icon">☀️</span>
+                    <span class="logo-text">SuperSmart</span>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="index.html#directions" class="nav-link">Направления</a>
+                    <a href="index.html#about" class="nav-link">О нас</a>
+                    <a href="index.html#reviews" class="nav-link">Отзывы</a>
+                    <a href="index.html#contact" class="nav-link">Контакты</a>
+                </nav>
+                <div class="header-phone">
+                    <a href="tel:+79182401811">+7(918)240-18-11</a><br><a href="tel:+79182401815">+7(918)240-18-15</a>
+                </div>
+                <button class="menu-toggle" aria-label="Меню">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="direction-hero red">
+        <div class="container">
+            <h1>🗣️ Логопед</h1>
+            <p>Квалифицированная помощь в исправлении речевых нарушений. Индивидуальный подход, игровая форма занятий, заметный результат</p>
+        </div>
+    </section>
+
+    <section class="direction-content">
+        <div class="container">
+            <div class="content-grid">
+                <div>
+                    <div class="content-section">
+                        <h2>Когда нужен логопед?</h2>
+                        <p>Речевые нарушения — не приговор, но чем раньше начать коррекцию, тем быстрее будет результат. Обратитесь к нам, если:</p>
+                        <ul class="benefits-list">
+                            <li>Ребенок неправильно произносит отдельные звуки</li>
+                            <li>Речь ребенка непонятна окружающим</li>
+                            <li>Малыш запинается или заикается</li>
+                            <li>Словарный запас ребенка значительно меньше возрастной нормы</li>
+                            <li>Ребенок плохо понимает обращенную речь</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>Что мы делаем?</h2>
+                        <ul class="benefits-list">
+                            <li><strong>Диагностика</strong> — точное определение проблемы</li>
+                            <li><strong>Постановка звуков</strong> — коррекция произношения</li>
+                            <li><strong>Развитие речи</strong> — расширение словарного запаса</li>
+                            <li><strong>Работа с заиканием</strong> — специальные техники</li>
+                            <li><strong>Развитие мелкой моторики</strong> — связь с речевым развитием</li>
+                            <li><strong>Консультации для родителей</strong> — рекомендации по домашним занятиям</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="sidebar-form">
+                        <h3>Запишитесь на консультацию</h3>
+                        <div class="price-card">
+                            <div class="price">3 000 ₽</div>
+                            <div class="price-label">в месяц (8 занятий)</div>
+                        </div>
+                        <form class="contact-form" id="speechForm">
+                            <div class="form-group">
+                                <label for="name">Имя ребенка</label>
+                                <input type="text" id="name" name="name" required placeholder="Как зовут?">
+                            </div>
+                            <div class="form-group">
+                                <label for="age">Возраст</label>
+                                <input type="number" id="age" name="age" min="3" max="10" required placeholder="Сколько лет?">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                            </div>
+                            <div class="form-group">
+                                <label for="problem">Какая проблема беспокоит?</label>
+                                <textarea id="problem" name="problem" rows="3" placeholder="Кратко опишите проблему"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Записаться бесплатно</button>
+                            <p class="form-note">Первая консультация бесплатно!</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Не ждите! Чем раньше начнете, тем быстрее результат</h2>
+                <p>Речевые нарушения легче исправить в раннем возрасте. Запишитесь на бесплатную консультацию уже сегодня</p>
+                <a href="index.html#contact" class="btn btn-primary btn-lg">Записаться бесплатно</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 SuperSmart. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('active');
+        });
+
+        document.getElementById('speechForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо за заявку! Мы свяжемся с вами для организации консультации.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
