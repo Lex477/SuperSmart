@@ -36,7 +36,7 @@
                 <p class="hero-subtitle">7 направлений обучения для детей от 3 до 14 лет. Профессиональные педагоги, современные методики, результат уже через 2 месяца</p>
                 <div class="hero-buttons">
                     <a href="#directions" class="btn btn-primary">Выбрать направление</a>
-                    <a href="#contact" class="btn btn-outline">Бесплатный пробный урок</a>
+                    <a href="#contact" class="btn btn-outline">Позвоните нам</a>
                 </div>
                 <div class="hero-stats">
                     <div class="stat-item">
@@ -147,7 +147,7 @@
             <div class="cta-content">
                 <h2>Запишитесь на бесплатный пробный урок</h2>
                 <p>Познакомьтесь с педагогом, оцените атмосферу и убедитесь в качестве наших занятий лично</p>
-                <a href="#contact" class="btn btn-primary btn-lg">Записаться бесплатно</a>
+                <a href="#contact" class="btn btn-primary btn-lg">Позвоните нам</a>
             </div>
         </div>
     </section>
@@ -196,51 +196,19 @@
         <div class="container">
             <h2 class="section-title">Свяжитесь с нами</h2>
             <div class="contact-grid">
-                <div class="contact-form-wrapper">
-                    <h3>Запишитесь на бесплатный пробный урок</h3>
-                    <form class="contact-form" id="mainForm">
-                        <div class="form-group">
-                            <label for="name">Имя ребенка</label>
-                            <input type="text" id="name" name="name" required placeholder="Как зовут ребенка?">
-                        </div>
-                        <div class="form-group">
-                            <label for="age">Возраст</label>
-                            <input type="number" id="age" name="age" min="3" max="14" required placeholder="Сколько лет?">
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Телефон</label>
-                            <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
-                        </div>
-                        <div class="form-group">
-                            <label for="direction">Интересующее направление</label>
-                            <select id="direction" name="direction">
-                                <option value="">Выберите направление</option>
-                                <option value="english">Английский язык</option>
-                                <option value="digital">Цифровая грамотность</option>
-                                <option value="robotics">Робототехника</option>
-                                <option value="drawing">Рисование</option>
-                                <option value="preschool">Дошкольная подготовка</option>
-                                <option value="guitar">Игра на гитаре</option>
-                                <option value="speech">Логопед</option>
-                            </select>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Записаться бесплатно</button>
-                        <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
-                    </form>
-                </div>
                 <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Телефон для записи</strong>
+                            <p><a href="tel:+79182401811">+7(918)240-18-11</a><br><a href="tel:+79182401815">+7(918)240-18-15</a></p>
+                        </div>
+                    </div>
                     <div class="contact-item">
                         <span class="contact-icon">📍</span>
                         <div>
                             <strong>Адрес</strong>
                             <p>Краснодарский край, Новокубанский район, ст. Советская, ул. Комсомольская д. 58</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-icon">📞</span>
-                        <div>
-                            <strong>Телефон</strong>
-                            <p><a href="tel:+79182401811">+7(918)240-18-11</a><br><a href="tel:+79182401815">+7(918)240-18-15</a></p>
                         </div>
                     </div>
                     <div class="contact-item">
@@ -258,18 +226,6 @@
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="newsletter">
-        <div class="container">
-            <div class="newsletter-content">
-                <h3>Получите бесплатный чек-лист "10 способов развить ребенка дома"</h3>
-                <form class="newsletter-form" id="newsletterForm">
-                    <input type="email" placeholder="Ваш email" required>
-                    <button type="submit" class="btn btn-primary">Получить чек-лист</button>
-                </form>
             </div>
         </div>
     </section>
@@ -327,18 +283,6 @@
     <script>
         document.querySelector('.menu-toggle').addEventListener('click', function() {
             document.querySelector('.nav').classList.toggle('active');
-        });
-
-        document.getElementById('mainForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Спасибо за заявку! Мы свяжемся с вами в ближайшее время.');
-            this.reset();
-        });
-
-        document.getElementById('newsletterForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Чек-лист отправлен на вашу почту!');
-            this.reset();
         });
     </script>
 </body>

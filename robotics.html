@@ -71,22 +71,9 @@
                             <div class="price">3 500 ₽</div>
                             <div class="price-label">в месяц (8 занятий)</div>
                         </div>
-                        <form class="contact-form" id="roboticsForm">
-                            <div class="form-group">
-                                <label for="name">Имя ребенка</label>
-                                <input type="text" id="name" name="name" required placeholder="Как зовут?">
-                            </div>
-                            <div class="form-group">
-                                <label for="age">Возраст</label>
-                                <input type="number" id="age" name="age" min="5" max="12" required placeholder="Сколько лет?">
-                            </div>
-                            <div class="form-group">
-                                <label for="phone">Телефон</label>
-                                <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
-                            </div>
-                            <button type="submit" class="btn btn-primary btn-full">Записаться бесплатно</button>
-                            <p class="form-note">Первое занятие бесплатно!</p>
-                        </form>
+                        <p><strong>Телефон для записи:</strong></p>
+                        <p><a href="tel:+79182401811">+7(918)240-18-11</a><br><a href="tel:+79182401815">+7(918)240-18-15</a></p>
+                        <p class="form-note">Первое занятие бесплатно!</p>
                     </div>
                 </div>
             </div>
@@ -98,7 +85,7 @@
             <div class="cta-content">
                 <h2>Ваш ребенок — будущий инженер? Начните с робототехники!</h2>
                 <p>Каждый великий инженер начинал с малого. Дайте ребенку шанс создать своего первого робота уже сегодня</p>
-                <a href="index.html#contact" class="btn btn-primary btn-lg">Записаться бесплатно</a>
+                <a href="index.html#contact" class="btn btn-primary btn-lg">Позвоните нам</a>
             </div>
         </div>
     </section>
@@ -114,12 +101,6 @@
     <script>
         document.querySelector('.menu-toggle').addEventListener('click', function() {
             document.querySelector('.nav').classList.toggle('active');
-        });
-
-        document.getElementById('roboticsForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Спасибо за заявку! Мы свяжемся с вами для организации пробного урока.');
-            this.reset();
         });
     </script>
 </body>
